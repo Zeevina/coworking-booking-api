@@ -6,7 +6,7 @@ const connectDB = async () => {
         await mongoose.connect(process.env.MONGO_URI);
         logger.info("Connected to MongoDB!");
     } catch (err) {
-        logger.error("Ett fel har inträffat vid anslutning till databasen:", err.message);
+        logger.error(`Ett fel inträffade vid anslutning till databasen: ${err.message}`);
         process.exit(1);
     }
 };
